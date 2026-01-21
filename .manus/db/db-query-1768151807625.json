@@ -1,0 +1,17 @@
+{
+  "query": "SELECT * FROM mapa ORDER BY createdAt DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3fBuRNW76GAhCas.root --database BpXxNR6v9sEuCAyYNGPT7V --execute SELECT * FROM mapa ORDER BY createdAt DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "1",
+      "url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663224434335/BpXxNR6v9sEuCAyYNGPT7V/mapas/mapa-trilhas-1768151737934-AjBIsP.jpeg",
+      "uploadedBy": "admin",
+      "createdAt": "2026-01-11 17:15:38",
+      "updatedAt": "2026-01-11 17:15:38"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\turl\tuploadedBy\tcreatedAt\tupdatedAt\n1\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663224434335/BpXxNR6v9sEuCAyYNGPT7V/mapas/mapa-trilhas-1768151737934-AjBIsP.jpeg\tadmin\t2026-01-11 17:15:38\t2026-01-11 17:15:38\n",
+  "stderr": "",
+  "execution_time_ms": 417
+}

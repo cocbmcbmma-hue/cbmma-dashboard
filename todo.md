@@ -1,0 +1,21 @@
+- [x] Remover limitação de altura no ScrollArea das equipes para suportar qualquer número de membros
+- [x] Corrigir definitivamente problema do botão Atualizar que não sincroniza dados da planilha
+- [x] Analisar tempo de sincronização do dashboard (documentado em ANALISE_TEMPO_SINCRONIZACAO.md)
+- [x] URGENTE: Corrigir botão Atualizar que não funciona no PC e celular do usuário
+- [x] Substituir logo do escudo pela logo do CBMMA
+- [x] Corrigir sistema de mapa para funcionar em múltiplos dispositivos (salvar no banco ao invés de localStorage)
+- [x] Adicionar funcionalidade de zoom ao mapa de trilhas
+- [x] Adicionar tabela de equipamentos na aba Recursos (total, em uso, disponível, indisponível)
+- [x] Sincronizar equipamentos da planilha Google Sheets com tabela de equipamentos
+- [x] Adicionar popovers nos cards de BM designados, BM disponíveis, BM indisponíveis e instituições mostrando seus componentes ao clicar
+- [x] Corrigir popover que fecha quando mouse move para rolar lista de militares disponíveis
+- [x] Ordenar listas de militares por ordem decrescente de antiguidade (hierarquia militar)
+- [x] Corrigir bug onde 1º TEN aparece abaixo dos ASP na ordenação
+- [x] Alterar data de início da operação de 04/01/2026 para 05/01/2026
+- [x] Remover texto 'Disponíveis' do card VIATURAS
+- [x] Criar relatório completo em DOCX sobre SCI aplicado na Operação Kids com dados da planilha
+- [x] Criar relatório de passagem de comando/turno seguindo Manual SCI oficial com estrutura organizacional, militares designados e ações realizadas
+- [x] Alterar data de início da operação de 05/01/2026 para 04/01/2026 no banner principal
+- [x] Ordenar lista de militares por antiguidade decrescente e aplicar cores por status (verde=disponível, azul=designado, vermelho=indisponível)
+- [x] Corrigir cor dos militares indisponíveis que não estão aparecendo em vermelho
+- [x] Implementar campo de busca para filtrar militares por nome em tempo real

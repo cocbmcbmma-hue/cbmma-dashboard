@@ -1,0 +1,27 @@
+ESTRUTURA DA ABA MAPA DE AÇÕES:
+
+Colunas visíveis:
+- QTD (quantidade/ordem)
+- DATA
+- EQUIPE
+- QTDE (quantidade de pessoas?)
+- RECURSO ADICIONAL
+  - DESCRIÇÃO
+  - PC (Ponto de Controle?)
+- MISSÃO
+  - PO (Ponto Objetivo?)
+  - PS (Ponto de Saída?)
+- SAÍDA (horário)
+- CHEGADA (horário)
+- ITINERÁRIO DE IDA
+  - DESLOCAMENTO
+  - MOTORES
+
+Dados visíveis:
+Linha 1: EBR3, 1 RÁDIO HT, PC, Até o rio Mearim (varredura), 08H00MIN, ASR01
+Linha 2: EBR4, MATERIAL DE MERGULHO, PC, Até o rio Mearim (varredura), 08H00MIN, ASR01
+Linha 3: EBR2, ESCOLA, 08H15
+Linha 4: EBR5
+Linha 5: EBR6
+
+IMPORTANTE: Ações em andamento são aquelas que têm DATA mas não têm horário de CHEGADA preenchido.

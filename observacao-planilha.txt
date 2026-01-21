@@ -1,0 +1,12 @@
+Observação da aba RECURSOS:
+
+Vejo apenas 5 militares BM com status DISPONÍVEL nas linhas visíveis:
+- Linha 91: SGT RAQUEL - DISPONÍVEL
+- Linha 93: SGT PAULO JOSÉ - DISPONÍVEL  
+- Linha 94: ASP DANIEL PEDRO - DISPONÍVEL
+- Linha 95: SGT GASPAR - DISPONÍVEL
+- Linha 96: SGT F SILVA - DISPONÍVEL
+
+O problema é que o script está contando TODOS os militares que não são DESIGNADO nem INDISPONÍVEL como DISPONÍVEL, mas na planilha a maioria não tem o status preenchido ou tem outros valores.
+
+Preciso baixar os dados completos da aba RECURSOS para ver todos os estados dos militares.

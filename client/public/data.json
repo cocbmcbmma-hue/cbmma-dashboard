@@ -1,0 +1,1998 @@
+{
+  "operacao": {
+    "nome": "OPERAÇÃO KIDS",
+    "dataInicio": "04/01/2026",
+    "status": "EM ANDAMENTO"
+  },
+  "resumo": {
+    "equipes": 2,
+    "militares": 102,
+    "militaresDesignados": 39,
+    "militaresDisponiveis": 20,
+    "militaresIndisponiveis": 43,
+    "viaturas": 13,
+    "acoesEmAndamento": 3,
+    "acoesRealizadas": 89,
+    "instituicoes": 0
+  },
+  "equipes": [
+    {
+      "id": "ALPHA",
+      "nome": "ALPHA",
+      "tipo": "EBR",
+      "membros": [
+        {
+          "nome": "BRAVO MIKE 1",
+          "origem": "BM"
+        },
+        {
+          "nome": "BRAVO MIKE 2",
+          "origem": "BM"
+        },
+        {
+          "nome": "BRAVO MIKE 3",
+          "origem": "BM"
+        },
+        {
+          "nome": "BRAVO MIKA 4",
+          "origem": "BM"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "id": "BRAVO",
+      "nome": "BRAVO",
+      "tipo": "EBR",
+      "membros": [
+        {
+          "nome": "MOREIRA",
+          "origem": "BM"
+        },
+        {
+          "nome": "RAFAELA",
+          "origem": "BM"
+        },
+        {
+          "nome": "DAMON",
+          "origem": "BM"
+        }
+      ],
+      "total": 3
+    }
+  ],
+  "recursos": {
+    "militares": {
+      "total": 102,
+      "designados": 39,
+      "disponiveis": 20,
+      "indisponiveis": 43,
+      "lista": [
+        {
+          "nome": "1º TEN GABRIELA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP MARIANA GUILHON",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP GUSTAVO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP WELLISON",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT C. CARDOSO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN PARGA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT DARLIVAN",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "2º TEN IGOR LIMA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP MOREIRA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP TEIXEIRA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP BRENO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP TAINAM",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP DIONE",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CAP PAIVA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN SARAH",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SGT RAQUEL",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SGT VALBERTO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT PAULO JOSÉ",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP EDLAURO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "2º TEN AUGUSTO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT MORAIS",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT ALMEIDA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "TC BITTENCOURT",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "2º TEN BENNESSON",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP FELIPE SOUZA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT M. SERRA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT BEZERRA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP DANIEL PEDRO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP GABRIEL OLIVEIRA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP JULYENE",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP JULIANA COLEHO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP LUCAS CUNHA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT GASPAR",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CEL CELIO ROBERTO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CEL SILVA JUNIOR",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CAP LUZINALDO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "MAJ JONATAN",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN RAFTSVALDO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CB QUARESMA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT PINHEIRO",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "MAJ DAVID HERISSON",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN RIBAMAR",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "SGT F SILVA",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN LUESLEY",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "CB LUCAS",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "ASP PRADO",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SD DIOGO SENA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º TEN CALEB",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN GENILSON",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN BENEVAL",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SGT ALISSON",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SGT MÔNICA",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "SGT MÔNICA",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "MAJ FREIRE",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN ROCHA",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "2º TEN MARCELO",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN BRANDÃO",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN HALYM",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "TC ISRAEL LOPES",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "1º TEN CASTELO BRANCO",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "CEL QOBM CLEYTON",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "CEL QOBM HÉLIO SENA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "MAJ QOCBM FRAZÃO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "MAJ QOCBM PABLO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "MAJ QOCBM IGOR",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º TEN QOCBM BORGES",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "CAP QOCBM ARLINDO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "MAJ QOCBM BRUNO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º TEN QOCBM GENILSON",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º TEN QOEMM MARCIO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOCBM BUNA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOCBM JUSCELINO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOCBM VILAR",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOCBM CÉSAR",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOCBM MAGALHAES",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOABM EMILSON",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "SUBTEN BM SILVA PINTO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOABM SILVA NETTO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º TEN QOABM FONSECA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "ASP OF BM RONALD",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º SGT QOPM-0 WENDELL",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º SGT QOPM-0 CARLOS SILVA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º SGT QOPM-0 ALMEIDA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "2º SGT QOPM-0 CABRAL",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 WOLFF",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 CLARKSON",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 CAROLINA",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 PABLO",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 DEYVES",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 J. WILSON",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 BORGES",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 JOSEFRAN",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 MATIAS",
+          "origem": "BM",
+          "estado": "INDISPONÍVEL"
+        },
+        {
+          "nome": "3º SGT QOPM-0 CRISLENE",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "3º SGT QOPM-0 STANEY",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "1º TEN QOCBM BRANDAO",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "3º SGT PEREIRA",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "CB LUCAS",
+          "origem": "BM",
+          "estado": "DISPONÍVEL"
+        },
+        {
+          "nome": "BM1",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "BM2",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "BM3",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        },
+        {
+          "nome": "BM4",
+          "origem": "BM",
+          "estado": "DESIGNADO"
+        }
+      ]
+    },
+    "viaturas": [
+      {
+        "nome": "GCIF 07",
+        "status": "DISPONIVEL",
+        "origem": "COCB-M",
+        "combustivel": "1/4"
+      },
+      {
+        "nome": "GCIF 08",
+        "status": "DISPONIVEL",
+        "origem": "COCB-M",
+        "combustivel": "3/4"
+      },
+      {
+        "nome": "MO 04",
+        "status": "DISPONIVEL",
+        "origem": "COCB-M",
+        "combustivel": "-"
+      },
+      {
+        "nome": "URSA 09",
+        "status": "INDISPONÍVEL",
+        "origem": "BBS",
+        "combustivel": "-"
+      },
+      {
+        "nome": "ASR 01",
+        "status": "DISPONIVEL",
+        "origem": "TIMON",
+        "combustivel": "3/4"
+      },
+      {
+        "nome": "CANIL",
+        "status": "DESIGNADO",
+        "origem": "2 BBM",
+        "combustivel": "-"
+      },
+      {
+        "nome": "GCIF 02",
+        "status": "DISPONIVEL",
+        "origem": "COCB-M",
+        "combustivel": "3/4"
+      },
+      {
+        "nome": "AR 78",
+        "status": "DISPONIVEL",
+        "origem": "6 BBM",
+        "combustivel": "-"
+      },
+      {
+        "nome": "DC 59",
+        "status": "INDISPONÍVEL",
+        "origem": "DEF. CIVIL",
+        "combustivel": "N/A"
+      },
+      {
+        "nome": "AR 103",
+        "status": "INDISPONÍVEL",
+        "origem": "COCB-M",
+        "combustivel": "-"
+      },
+      {
+        "nome": "AR 48",
+        "status": "DESIGNADO",
+        "origem": "COCB-S",
+        "combustivel": "3/4"
+      },
+      {
+        "nome": "AR 75",
+        "status": "DESIGNADO",
+        "origem": "COCB-M",
+        "combustivel": "-"
+      },
+      {
+        "nome": "VTR TESTE",
+        "status": "DISPONIVEL",
+        "origem": "CUIUCUIU",
+        "combustivel": "8/8"
+      }
+    ],
+    "equipamentos": [
+      {
+        "nome": "ROUPAS DE APICULTOR",
+        "disponivel": 3,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 3
+      },
+      {
+        "nome": "COLETE SALVA VIDA",
+        "disponivel": 4,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 4
+      },
+      {
+        "nome": "BOLSA DE APH",
+        "disponivel": 3,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 3
+      },
+      {
+        "nome": "RÁDIOS HT",
+        "disponivel": 7,
+        "empregado": 2,
+        "indisponivel": 0,
+        "total": 9
+      },
+      {
+        "nome": "CAIAQUE",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 2,
+        "total": 2
+      },
+      {
+        "nome": "REMOS",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 2,
+        "total": 2
+      },
+      {
+        "nome": "ROUPA DE MERGULHO",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "PAR DE NADADEIRA",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "MÁSCARA DE MERGULHO",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "CORDA FLUTUANTE",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "PARES DE LUVA",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "BOIA DE SINALIZAÇÃO",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "MÁSCARA+SNORKEL",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "CINTO DE LASTRO",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "CONJUNTO REGULADOR DE PRESSÃO",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "PAR DE NADADEIRA",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "LANTERNAS",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "KIT DE CARREGAMENTO LANTERNA",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "PAR DE BOTAS",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "COLETE EQUILIBRADOR",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "ROUPA DE NEOPRENE",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "CILINDRO DE MERGULHO",
+        "disponivel": 4,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 4
+      },
+      {
+        "nome": "PNEU ESTEPE",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "FACA DE MERGULHO",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "COLETE SALVA VIDAS",
+        "disponivel": 4,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 4
+      },
+      {
+        "nome": "SPOOL",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "CABO DE TRANSFERÊNCIA DE CARGA",
+        "disponivel": 0,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 0
+      },
+      {
+        "nome": "FOGUETE (ROJÃO)",
+        "disponivel": 2,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 2
+      },
+      {
+        "nome": "CARREG. RADIOS HT",
+        "disponivel": 7,
+        "empregado": 3,
+        "indisponivel": 0,
+        "total": 10
+      },
+      {
+        "nome": "MOTOSSERRA",
+        "disponivel": 1,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 1
+      },
+      {
+        "nome": "FACÕES",
+        "disponivel": 5,
+        "empregado": 0,
+        "indisponivel": 0,
+        "total": 5
+      },
+      {
+        "nome": "NOTEBOOK",
+        "disponivel": 0,
+        "empregado": 1,
+        "indisponivel": 0,
+        "total": 1
+      },
+      {
+        "nome": "RADIO MOTOROLA",
+        "disponivel": 11,
+        "empregado": 5,
+        "indisponivel": 0,
+        "total": 16
+      },
+      {
+        "nome": "CARREGADORES RADIO MOTOROLA",
+        "disponivel": 5,
+        "empregado": 2,
+        "indisponivel": 0,
+        "total": 7
+      },
+      {
+        "nome": "BATERIAS RADIO MOTOROLA",
+        "disponivel": 5,
+        "empregado": 2,
+        "indisponivel": 0,
+        "total": 7
+      },
+      {
+        "nome": "COLETE SALVA VIDAS TESTE",
+        "disponivel": 1,
+        "empregado": 1,
+        "indisponivel": 0,
+        "total": 2
+      }
+    ],
+    "caes": [
+      {
+        "nome": "PANDORA",
+        "status": "INDISPONÍVEL",
+        "observacao": ""
+      },
+      {
+        "nome": "FLECHA",
+        "status": "INDISPONÍVEL",
+        "observacao": "BAIXOU NO DIA 08JAN26"
+      },
+      {
+        "nome": "ZOE",
+        "status": "DISPONÍVEL",
+        "observacao": "BAIXO RENDIMENTO NO DIA 11JAN26/ ELA PERCORREU 25KM"
+      },
+      {
+        "nome": "CHICO",
+        "status": "DISPONÍVEL",
+        "observacao": "CHICO JÁ ANDOU 52,5 KM (11JAN26)"
+      },
+      {
+        "nome": "LOGAN",
+        "status": "DISPONÍVEL",
+        "observacao": ""
+      },
+      {
+        "nome": "SIRIUS",
+        "status": "DISPONÍVEL",
+        "observacao": "ODOR ESPECIFICO"
+      },
+      {
+        "nome": "DORA",
+        "status": "DISPONÍVEL",
+        "observacao": ""
+      },
+      {
+        "nome": "DUCK",
+        "status": "DISPONÍVEL",
+        "observacao": "VARREDURA"
+      },
+      {
+        "nome": "CLARK",
+        "status": "DISPONÍVEL",
+        "observacao": "VARREDURA"
+      }
+    ]
+  },
+  "acoes": [
+    {
+      "data": "16/01/2026",
+      "equipe": "MERGULHO",
+      "recursosAdicionais": [],
+      "pontoSaida": "PC",
+      "pontoObjetivo": "Missão Mergulho",
+      "horarioSaida": "",
+      "horarioChegada": "",
+      "deslocamento": "",
+      "status": "EM ANDAMENTO"
+    },
+    {
+      "data": "",
+      "equipe": "caes",
+      "recursosAdicionais": [],
+      "pontoSaida": "",
+      "pontoObjetivo": "Missão de Cães",
+      "horarioSaida": "",
+      "horarioChegada": "",
+      "deslocamento": "",
+      "status": "EM ANDAMENTO"
+    },
+    {
+      "data": "",
+      "equipe": "varredura",
+      "recursosAdicionais": [],
+      "pontoSaida": "",
+      "pontoObjetivo": "Missão de Varredura",
+      "horarioSaida": "",
+      "horarioChegada": "",
+      "deslocamento": "",
+      "status": "EM ANDAMENTO"
+    },
+    {
+      "data": "21/01/2026",
+      "equipe": "TESTE",
+      "recursosAdicionais": [
+        {
+          "qtde": "1",
+          "descricao": "COLETE SALVA VIDAS TESTE"
+        }
+      ],
+      "pontoSaida": "PC",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "15:00",
+      "horarioChegada": "16:00",
+      "deslocamento": "",
+      "status": "CONCLUÍDA"
+    }
+  ],
+  "historico": [
+    {
+      "quantidade": "1",
+      "data": "10/01/2026",
+      "equipe": "EBR2",
+      "qtde": "1",
+      "descricao": "DRONE",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "07H05MIN",
+      "horarioChegada": "21H00MIN"
+    },
+    {
+      "quantidade": "2",
+      "data": "10/01/2026",
+      "equipe": "EBR 1",
+      "qtde": "1",
+      "descricao": "DRONE",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "07H42MIN",
+      "horarioChegada": "19H26MIN"
+    },
+    {
+      "quantidade": "3",
+      "data": "10/01/2026",
+      "equipe": "EBR3",
+      "qtde": "2",
+      "descricao": "CÃES",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H40MIN",
+      "horarioChegada": "18H30MIN"
+    },
+    {
+      "quantidade": "4",
+      "data": "10/01/2026",
+      "equipe": "EBR4",
+      "qtde": "2",
+      "descricao": "COLETE",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H40MIN",
+      "horarioChegada": "18H10MIN"
+    },
+    {
+      "quantidade": "5",
+      "data": "10/01/2026",
+      "equipe": "EBR10",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "16H43MIN",
+      "horarioChegada": "17H48MIN"
+    },
+    {
+      "quantidade": "6",
+      "data": "10/01/2026",
+      "equipe": "EBR9",
+      "qtde": "2",
+      "descricao": "CAIAQUES",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14H30MIN",
+      "horarioChegada": "16H29MIN"
+    },
+    {
+      "quantidade": "10",
+      "data": "10/01/2026",
+      "equipe": "EBR8",
+      "qtde": "2",
+      "descricao": "RÁDIOS HT",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10H58MIN",
+      "horarioChegada": "17H05MIN"
+    },
+    {
+      "quantidade": "11",
+      "data": "10/01/2026",
+      "equipe": "EB1",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "12H30MIN"
+    },
+    {
+      "quantidade": "12",
+      "data": "10/01/2026",
+      "equipe": "EB2",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PE",
+      "pontoObjetivo": "PE",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "12H30MIN"
+    },
+    {
+      "quantidade": "13",
+      "data": "10/01/2026",
+      "equipe": "EB3",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "12H30MIN"
+    },
+    {
+      "quantidade": "14",
+      "data": "10/01/2026",
+      "equipe": "EBR3",
+      "qtde": "2",
+      "descricao": "CÃES",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H40MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "15",
+      "data": "10/01/2026",
+      "equipe": "EBR4",
+      "qtde": "2",
+      "descricao": "COLETE",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H40MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "16",
+      "data": "09/01/2026",
+      "equipe": "EBR2",
+      "qtde": "",
+      "descricao": "MOCHILA DE APH",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "22H",
+      "horarioChegada": "01H30MIN"
+    },
+    {
+      "quantidade": "17",
+      "data": "09/01/2026",
+      "equipe": "SGT QARESMA E SGT GASPAR",
+      "qtde": "2",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "23H30MIN",
+      "horarioChegada": "01H30MIN"
+    },
+    {
+      "quantidade": "18",
+      "data": "09/01/2026",
+      "equipe": "SGT BEZERRA",
+      "qtde": "1",
+      "descricao": "DRONE",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "22H19MIN",
+      "horarioChegada": "23H00MIN"
+    },
+    {
+      "quantidade": "19",
+      "data": "09/01/2026",
+      "equipe": "EBR5",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "06H44MIN",
+      "horarioChegada": "10H00MIN"
+    },
+    {
+      "quantidade": "20",
+      "data": "09/01/2026",
+      "equipe": "EBR1",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "06H40MIN",
+      "horarioChegada": "17H35MIN"
+    },
+    {
+      "quantidade": "21",
+      "data": "09/01/2026",
+      "equipe": "MAJ JONATHAN E SGT GASPAR",
+      "qtde": "2",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "06H40MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "22",
+      "data": "09/01/2026",
+      "equipe": "EBR3",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07H35MIN",
+      "horarioChegada": "09H45MIN"
+    },
+    {
+      "quantidade": "23",
+      "data": "09/01/2026",
+      "equipe": "EBR 4",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09H55MIN",
+      "horarioChegada": "10H27MIN"
+    },
+    {
+      "quantidade": "24",
+      "data": "09/01/2026",
+      "equipe": "MAJ JONATHAN, SGT M SERRA E SGT RAQUEL",
+      "qtde": "3",
+      "descricao": "PANDORA",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "",
+      "horarioChegada": "10H28MIN"
+    },
+    {
+      "quantidade": "25",
+      "data": "09/01/2026",
+      "equipe": "EBR 6",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "26",
+      "data": "09/01/2026",
+      "equipe": "EBR 3+CEL SILVA JUNIOR+MAJ JONATHAN+SGT GASPAR+WELLINGTON (HABLOC)",
+      "qtde": "",
+      "descricao": "GCIF 07",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10H55MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "27",
+      "data": "09/01/2026",
+      "equipe": "ASP LUCAS CUNHA+ASP GABRIEL OLIVEIRA+ASP JULIANA COELHO+CAP PM MAGALHÃES",
+      "qtde": "4",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "12H56MIN",
+      "horarioChegada": "13H40MIN"
+    },
+    {
+      "quantidade": "28",
+      "data": "09/01/2026",
+      "equipe": "EBR4",
+      "qtde": "",
+      "descricao": "GCIF 08",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15H19MIN",
+      "horarioChegada": "18H"
+    },
+    {
+      "quantidade": "29",
+      "data": "09/01/2026",
+      "equipe": "MAJ JONATHAN+ASP GABRIEL OLIVEIRA",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15H10MIN",
+      "horarioChegada": "15H29MIN"
+    },
+    {
+      "quantidade": "30",
+      "data": "09/01/2026",
+      "equipe": "EBR5",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15H29MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "31",
+      "data": "09/01/2026",
+      "equipe": "EBR3",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10H55MIN",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "32",
+      "data": "09/01/2026",
+      "equipe": "EBR2",
+      "qtde": "",
+      "descricao": "GCIF 07",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14H29MIN",
+      "horarioChegada": "17H51MIN"
+    },
+    {
+      "quantidade": "33",
+      "data": "09/01/2026",
+      "equipe": "EBR5",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15H29MIN",
+      "horarioChegada": "16H15MIN"
+    },
+    {
+      "quantidade": "34",
+      "data": "09/01/2026",
+      "equipe": "TEN BRANDÃO+ASP GABRIEL OLIVEIRA",
+      "qtde": "",
+      "descricao": "AR-78",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15H55MIN",
+      "horarioChegada": "16H15MIN"
+    },
+    {
+      "quantidade": "35",
+      "data": "11/01/2026",
+      "equipe": "EBR5",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H15MIN",
+      "horarioChegada": "10H00MIN"
+    },
+    {
+      "quantidade": "36",
+      "data": "11/01/2026",
+      "equipe": "EBR6",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H15MIN",
+      "horarioChegada": "10H00MIN"
+    },
+    {
+      "quantidade": "37",
+      "data": "11/01/2026",
+      "equipe": "EBR3",
+      "qtde": "1",
+      "descricao": "RÁDIO HT",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "12H09MIN"
+    },
+    {
+      "quantidade": "38",
+      "data": "11/01/2026",
+      "equipe": "EBR4",
+      "qtde": "",
+      "descricao": "MATERIAL DE MERGULHO",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "12H14MIN"
+    },
+    {
+      "quantidade": "39",
+      "data": "11/01/2026",
+      "equipe": "EBR7",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09H25MIN",
+      "horarioChegada": "12H44MIN"
+    },
+    {
+      "quantidade": "40",
+      "data": "11/01/2026",
+      "equipe": "EBR8",
+      "qtde": "1",
+      "descricao": "RÁDIO HT",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09H25MIN",
+      "horarioChegada": "12H50MIN"
+    },
+    {
+      "quantidade": "42",
+      "data": "11/01/2026",
+      "equipe": "EBR9",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09H25MIN",
+      "horarioChegada": "12H50MIN"
+    },
+    {
+      "quantidade": "43",
+      "data": "11/01/2026",
+      "equipe": "EBR10",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "11H20MIN",
+      "horarioChegada": "13H35MIN"
+    },
+    {
+      "quantidade": "44",
+      "data": "11/01/2026",
+      "equipe": "EBR11",
+      "qtde": "1",
+      "descricao": "DRONE",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "16H10MIN",
+      "horarioChegada": "18H37MIN"
+    },
+    {
+      "quantidade": "45",
+      "data": "12/01/2026",
+      "equipe": "EBR1",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08H00MIN",
+      "horarioChegada": "14H34MIN"
+    },
+    {
+      "quantidade": "46",
+      "data": "12/01/2026",
+      "equipe": "CANIL",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "07H52MIN",
+      "horarioChegada": "11H00MIN"
+    },
+    {
+      "quantidade": "47",
+      "data": "12/01/2026",
+      "equipe": "EBR2",
+      "qtde": "1",
+      "descricao": "RÁDIO HT",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H10MIN",
+      "horarioChegada": "13H00MIN"
+    },
+    {
+      "quantidade": "48",
+      "data": "12/01/2026",
+      "equipe": "EBR3",
+      "qtde": "1",
+      "descricao": "RÁDIO HT",
+      "pontoSaida": "ESCOLA",
+      "pontoObjetivo": "ESCOLA",
+      "horarioSaida": "08H10MIN",
+      "horarioChegada": "13H00MIN"
+    },
+    {
+      "quantidade": "49",
+      "data": "12/01/2026",
+      "equipe": "EBR4",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08H55MIN",
+      "horarioChegada": "12H30MIN"
+    },
+    {
+      "quantidade": "50",
+      "data": "12/01/2026",
+      "equipe": "EBR 5",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "ESTRADA QUE VAI AO POVOADO",
+      "pontoObjetivo": "ESTRADA QUE VAI AO POVOADO",
+      "horarioSaida": "09H35MIN",
+      "horarioChegada": "11H00MIN"
+    },
+    {
+      "quantidade": "51",
+      "data": "12/01/2026",
+      "equipe": "MAJ JONATAN",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10H30MIN",
+      "horarioChegada": "12H20MIN"
+    },
+    {
+      "quantidade": "52",
+      "data": "12/01/2026",
+      "equipe": "EBR6",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "13H40MIN",
+      "horarioChegada": "18:00"
+    },
+    {
+      "quantidade": "53",
+      "data": "13/01/2026",
+      "equipe": "A  e B",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "07:00",
+      "horarioChegada": "11:40"
+    },
+    {
+      "quantidade": "54",
+      "data": "13/01/2026",
+      "equipe": "G e H",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "07:00",
+      "horarioChegada": "12:30"
+    },
+    {
+      "quantidade": "55",
+      "data": "13/01/2026",
+      "equipe": "C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "07:00",
+      "horarioChegada": "10:00"
+    },
+    {
+      "quantidade": "56",
+      "data": "13/01/2026",
+      "equipe": "D",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "07:00",
+      "horarioChegada": "11:40"
+    },
+    {
+      "quantidade": "57",
+      "data": "13/01/2026",
+      "equipe": "E",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "10:40"
+    },
+    {
+      "quantidade": "58",
+      "data": "13/01/2026",
+      "equipe": "F",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "09:30"
+    },
+    {
+      "quantidade": "59",
+      "data": "13/01/2026",
+      "equipe": "I",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "07:00",
+      "horarioChegada": "11:40"
+    },
+    {
+      "quantidade": "60",
+      "data": "13/01/2026",
+      "equipe": "C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "10:25",
+      "horarioChegada": "12:15"
+    },
+    {
+      "quantidade": "61",
+      "data": "13/01/2026",
+      "equipe": "E",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:45",
+      "horarioChegada": "10:30"
+    },
+    {
+      "quantidade": "62",
+      "data": "13/01/2026",
+      "equipe": "F",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:00",
+      "horarioChegada": "17:00"
+    },
+    {
+      "quantidade": "63",
+      "data": "13/01/2026",
+      "equipe": "DRONE PMMA",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15:00",
+      "horarioChegada": "17:30"
+    },
+    {
+      "quantidade": "64",
+      "data": "13/01/2026",
+      "equipe": "DRONE CBMMA",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15:00",
+      "horarioChegada": "16:10"
+    },
+    {
+      "quantidade": "65",
+      "data": "13/01/2026",
+      "equipe": "E",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:00",
+      "horarioChegada": "17:00"
+    },
+    {
+      "quantidade": "66",
+      "data": "13/01/2026",
+      "equipe": "G e H",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:00",
+      "horarioChegada": "17:00"
+    },
+    {
+      "quantidade": "67",
+      "data": "13/01/2026",
+      "equipe": "B C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "14:00",
+      "horarioChegada": "17:20"
+    },
+    {
+      "quantidade": "68",
+      "data": "13/01/2026",
+      "equipe": "A D I",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "14:00",
+      "horarioChegada": "16:40"
+    },
+    {
+      "quantidade": "69",
+      "data": "13/01/2026",
+      "equipe": "DRONE EB",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:00",
+      "horarioChegada": "17:00"
+    },
+    {
+      "quantidade": "70",
+      "data": "14/01/2026",
+      "equipe": "F",
+      "qtde": "",
+      "descricao": "`",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:00",
+      "horarioChegada": "17:00"
+    },
+    {
+      "quantidade": "71",
+      "data": "14/01/2026",
+      "equipe": "E",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:00",
+      "horarioChegada": "12:30"
+    },
+    {
+      "quantidade": "72",
+      "data": "14/01/2026",
+      "equipe": "A D I",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "09:00",
+      "horarioChegada": "13:00"
+    },
+    {
+      "quantidade": "73",
+      "data": "14/01/2026",
+      "equipe": "B C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "P1",
+      "pontoObjetivo": "P1",
+      "horarioSaida": "09:00",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "74",
+      "data": "14/01/2026",
+      "equipe": "G H (EB)",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:00",
+      "horarioChegada": "13:30"
+    },
+    {
+      "quantidade": "75",
+      "data": "14/01/2026",
+      "equipe": "J",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:00",
+      "horarioChegada": "13:19"
+    },
+    {
+      "quantidade": "76",
+      "data": "14/01/2026",
+      "equipe": "J",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:00",
+      "horarioChegada": "18:00"
+    },
+    {
+      "quantidade": "77",
+      "data": "15/01/2026",
+      "equipe": "G H",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "13:00"
+    },
+    {
+      "quantidade": "78",
+      "data": "15/01/2026",
+      "equipe": "E",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "12:00"
+    },
+    {
+      "quantidade": "79",
+      "data": "15/01/2026",
+      "equipe": "F",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "11:30"
+    },
+    {
+      "quantidade": "80",
+      "data": "15/01/2026",
+      "equipe": "A D I",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "12:30"
+    },
+    {
+      "quantidade": "81",
+      "data": "15/01/2026",
+      "equipe": "B C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:00",
+      "horarioChegada": "11:36"
+    },
+    {
+      "quantidade": "82",
+      "data": "15/01/2026",
+      "equipe": "Embarca e Varrredura",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "13:40",
+      "horarioChegada": "18:00"
+    },
+    {
+      "quantidade": "83",
+      "data": "16/01/2026",
+      "equipe": "CANIL",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "07:45",
+      "horarioChegada": "12:08"
+    },
+    {
+      "quantidade": "84",
+      "data": "16/01/2026",
+      "equipe": "EQUIPE DE MERGULHO",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "08:15",
+      "horarioChegada": "12:08"
+    },
+    {
+      "quantidade": "85",
+      "data": "16/01/2026",
+      "equipe": "STAFF + FRAÇÃO BUSCA",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "09:03",
+      "horarioChegada": "11:05:00 (EQ BUSCA)/11:30 Staff"
+    },
+    {
+      "quantidade": "86",
+      "data": "16/01/2026",
+      "equipe": "STAFF + FRAÇÃO BUSCA",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10:30",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "87",
+      "data": "16/01/2026",
+      "equipe": "Equipe Mergulho e Cmt Incidente",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "",
+      "horarioChegada": "17:25"
+    },
+    {
+      "quantidade": "88",
+      "data": "16/01/2026",
+      "equipe": "Canil 1",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:25",
+      "horarioChegada": "18H"
+    },
+    {
+      "quantidade": "89",
+      "data": "16/01/2026",
+      "equipe": "Canil 2",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:45",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "90",
+      "data": "16/01/2026",
+      "equipe": "Canil 3",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "14:45",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "91",
+      "data": "16/01/2026",
+      "equipe": "EQUIPE C",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15:00",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "92",
+      "data": "16/01/2026",
+      "equipe": "EQUIPE D",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "15:00",
+      "horarioChegada": ""
+    },
+    {
+      "quantidade": "93",
+      "data": "17/01/2026",
+      "equipe": "EQUIPE DE MERGULHO",
+      "qtde": "",
+      "descricao": "",
+      "pontoSaida": "PC",
+      "pontoObjetivo": "PC",
+      "horarioSaida": "10:40",
+      "horarioChegada": ""
+    }
+  ],
+  "instituicoes": []
+}

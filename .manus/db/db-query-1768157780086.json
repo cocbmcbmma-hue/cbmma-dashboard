@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO equipamentos (nome, total, emUso, disponivel, indisponivel) VALUES\n('Corda de Resgate 50m', 5, 2, 2, 1),\n('Cilindro de Oxigênio', 12, 4, 6, 2),\n('Maca de Resgate', 8, 1, 6, 1),\n('Lanterna LED', 15, 8, 5, 2),\n('Bote Inflável', 3, 1, 2, 0),\n('Bomba de Água', 4, 2, 1, 1),\n('Detector de Movimento', 10, 5, 4, 1),\n('Coletes Salva-vidas', 20, 8, 10, 2);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3fBuRNW76GAhCas.root --database BpXxNR6v9sEuCAyYNGPT7V --execute INSERT INTO equipamentos (nome, total, emUso, disponivel, indisponivel) VALUES\n('Corda de Resgate 50m', 5, 2, 2, 1),\n('Cilindro de Oxigênio', 12, 4, 6, 2),\n('Maca de Resgate', 8, 1, 6, 1),\n('Lanterna LED', 15, 8, 5, 2),\n('Bote Inflável', 3, 1, 2, 0),\n('Bomba de Água', 4, 2, 1, 1),\n('Detector de Movimento', 10, 5, 4, 1),\n('Coletes Salva-vidas', 20, 8, 10, 2);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 429
+}

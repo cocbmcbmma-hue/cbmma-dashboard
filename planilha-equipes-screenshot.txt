@@ -1,0 +1,52 @@
+Análise da aba EQUIPES do Google Sheets:
+
+EBR1 (coluna A):
+- Linha 2: 1º TEN GABRIELA - BM
+- Linha 3: ASP MARIANA GUILHON - BM
+- Linha 4: ASP GUSTAVO - BM
+- Linha 5: ASP WELLISON - BM
+- Linha 6: SGT C. CARDOSO - BM
+- Linha 7: CAP ESTRELA - BPA
+- Linha 8: SGT CHAVES - BPA
+- Linha 9: SGT GUTERRES - BPA
+- Linha 10: CB MENEZES - BPA
+
+Total EBR1: 9 membros
+
+EBR3 (coluna C):
+- 2º TEN IGOR LIMA - BM
+- ASP MOREIRA - BM
+- ASP TEIXEIRA - BM
+- ASP TAINAM - BM
+- ASP DIONE - BM
+
+Total EBR3: 5 membros
+
+EBR6 (coluna E):
+- SGT RAQUEL - BM
+- SGT F SILVA - BM
+- SGT PAULO JOSÉ - BM
+- SGT ALMEIDA - BM
+- SGT MORAES - BM
+
+Total EBR6: 5 membros
+
+EBR9 (coluna G):
+- ASP EDLAURO - BM
+- ASP GABRIEL OLIVEIRA - BM
+- CB LUCAS - BM
+- CB FRANCISCO - BM
+- SGT DARLIVAN - BM
+- SD MATHEUS - BM
+- SD G. PINHEIRO - BPA
+
+Total EBR9: 7 membros
+
+Outras equipes visíveis na parte inferior:
+- CANIL PM
+- MAJ SAMARINO
+- PM1
+- PM2
+- HAB LOC
+
+Total geral de membros nas equipes EBR: 9 + 5 + 5 + 7 = 26 membros

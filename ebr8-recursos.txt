@@ -1,0 +1,10 @@
+Observação da aba MAPA DE AÇÕES - EBR8:
+
+Linha 6: EBR8 - RECURSO ADICIONAL: 1 RÁDIO HT
+Linha 9: EBR8 - RECURSO ADICIONAL: 1 DRONE
+
+A EBR8 tem 2 recursos adicionais listados em linhas separadas:
+- 1 RÁDIO HT
+- 1 DRONE
+
+O script precisa processar múltiplos recursos adicionais por equipe e exibi-los todos no dashboard.

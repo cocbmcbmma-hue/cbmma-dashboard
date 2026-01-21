@@ -1,0 +1,18 @@
+[Unit]
+Description=Dashboard OPERAÇÃO KIDS
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/dashboard-cocb
+ExecStart=/home/ubuntu/dashboard-cocb/start-production.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+Environment="NODE_ENV=production"
+Environment="PORT=3000"
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  dashboard:
+    build: .
+    container_name: operacao-kids-dashboard
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    volumes:
+      - ./client/public/data.json:/app/dist/public/data.json
+      - dashboard-logs:/var/log/dashboard
+    restart: always
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000', (r) => {if (r.statusCode !== 200) throw new Error(r.statusCode)})"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+
+  sync-scheduler:
+    build: .
+    container_name: operacao-kids-sync
+    command: node -e "
+      const { spawn } = require('child_process');
+      const fs = require('fs');
+      
+      async function sync() {
+        console.log('[' + new Date().toISOString() + '] Sincronizando dados...');
+        const proc = spawn('node', ['sync-google-sheets.mjs']);
+        
+        proc.stdout.on('data', (data) => console.log(data.toString()));
+        proc.stderr.on('data', (data) => console.error(data.toString()));
+        
+        proc.on('close', (code) => {
+          if (code === 0) {
+            console.log('[' + new Date().toISOString() + '] Sincronização concluída');
+          } else {
+            console.error('[' + new Date().toISOString() + '] Erro na sincronização');
+          }
+        });
+      }
+      
+      // Sincronizar imediatamente
+      sync();
+      
+      // Sincronizar a cada hora
+      setInterval(sync, 60 * 60 * 1000);
+    "
+    volumes:
+      - ./client/public/data.json:/app/dist/public/data.json
+      - sync-logs:/var/log/dashboard
+    restart: always
+    depends_on:
+      - dashboard
+
+volumes:
+  dashboard-logs:
+  sync-logs:
