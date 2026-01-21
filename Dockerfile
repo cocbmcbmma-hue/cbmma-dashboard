@@ -10,7 +10,7 @@ RUN npm install -g pnpm
 COPY package.json pnpm-lock.yaml ./
 
 # Instalar dependências
-RUN pnpm install --frozen-lockfile
+RUN pnpm install --no-frozen-lockfile
 
 # Copiar código-fonte
 COPY . .
@@ -33,7 +33,7 @@ COPY --from=builder /app/client/public ./dist/public
 COPY sync-google-sheets.mjs ./
 
 # Instalar apenas dependências de produção
-RUN pnpm install --prod --frozen-lockfile
+RUN pnpm install --prod --no-frozen-lockfile
 
 # Criar diretórios para logs
 RUN mkdir -p /var/log/dashboard
